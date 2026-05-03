@@ -1,0 +1,20 @@
+A tool that contains a large collection of various tools, very similar to Tool-X. It can be used as an alternative if you face issues installing Tool-X.
+
+How to install Lazymux:
+
+$ pkg install python git
+
+Install Python and Git tool required to run Lazymux.
+
+$ git clone https://github.com/Gameye98/Lazymux
+
+Clone the Lazymux repository from GitHub.
+
+$ cd Lazymux
+
+Enter the Lazymux folder.
+
+$ python lazymux.py
+
+Run the Lazymux tool.
+

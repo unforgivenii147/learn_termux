@@ -1,0 +1,70 @@
+$ termux-setup-storage
+
+Grant Termux permission to access storage to install tools and save files.
+
+Basic commands to update the system and tools (recommended before starting and periodically):
+
+$ pkg update
+
+Update the list of available packages.
+
+$ pkg upgrade
+
+Upgrade installed packages to the latest version.
+
+$ apt update
+
+Update the package list using apt.
+
+$ apt upgrade
+
+Upgrade installed packages using apt.
+
+Installing development environments and programming languages in Termux:
+
+$ pkg install python
+
+Install Python programming language version 1.
+
+$ pkg install python2
+
+Install Python programming language version 2.
+
+$ pkg install python3
+
+Install Python programming language version 3.
+
+$ pkg install git
+
+Install Git tool for code management.
+
+$ pkg install ruby
+
+Install Ruby programming language.
+
+Installing some utility tools in Termux:
+
+$ pkg install pip
+
+Install the Python package manager.
+
+$ pkg install unzip
+
+Install tool to extract zip files.
+
+$ pkg install nano
+
+Install Nano text editor.
+
+$ pkg install root-repo
+
+Add root-repo repository for extra tools.
+
+$ pkg install x11-repo
+
+Add x11-repo repository to run graphical environments.
+
+$ pkg install php
+
+Install PHP programming language.
+

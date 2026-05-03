@@ -1,0 +1,10 @@
+این مشکل را با مراحل ساده حل کنید؛ این دستورات را وارد کنید:
+
+$ pkg remove game-repo
+
+$ pkg remove science-repo
+
+$ pkg update -y
+
+$ pkg upgrade -y
+

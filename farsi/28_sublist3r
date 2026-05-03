@@ -1,0 +1,26 @@
+ابزار Sublist3r یک ابزار متن‌باز است که با زبان پایتون نوشته شده و به شما کمک می‌کند زیردامنه‌های مرتبط با یک دامنه اصلی خاص را شناسایی کنید. این ابزار بر اساس موتورهای جستجو و سرویس‌های تحلیل داده عمومی کار می‌کند.
+
+نصب
+
+$ apt update && apt upgrade
+
+$ pkg install python git
+
+$ git clone https://github.com/aboul3la/Sublist3r.git
+
+$ cd Sublist3r
+
+$ pip install -r requirements.txt
+
+نمایش فهرست گزینه‌ها:
+
+$ python sublist3r.py -h
+
+آزمایش ابزار روی دامنه شخصی:
+
+$ python sublist3r.py -d mytestdomain.com
+
+ذخیره نتایج در یک فایل:
+
+$ python sublist3r.py -d mytestdomain.com -o results.txt
+

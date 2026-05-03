@@ -1,0 +1,50 @@
+BackBox یک توزیع لینوکس معروف و قدرتمند است که بر پایه Ubuntu ساخته شده و تمرکز زیادی بر امنیت سایبری و تست نفوذ دارد. در حوزه امنیت استفاده می‌شود و ابزارهای اختصاصی برای این منظور دارد.
+
+نصب
+
+کد زیر را کامل کپی کرده و در برنامه Termux بچسبانید:
+
+$ pkg install wget openssl-tool proot -y && hash -r && wget https://raw.githubusercontent.com/EXALAB/AnLinux-Resources/master/Scripts/Installer/BackBox/backbox.sh && bash backbox.sh
+
+پس از نصب ترمینال، باید رابط گرافیکی را نصب کنید. ترمینال را باز کرده و این دستور را کپی کنید:
+
+$ wget https://raw.githubusercontent.com/EXALAB/AnLinux-Resources/master/Scripts/DesktopEnvironment/Apt/Xfce4/de-apt-xfce4.sh && bash de-apt-xfce4.sh
+
+پس از نصب، از شما خواسته می‌شود رمز عبور ایجاد کنید. آن را با دقت ذخیره کنید زیرا بعداً به آن نیاز خواهید داشت.
+
+پس از اتمام، پیامی مشاهده خواهید کرد که نشان می‌دهد سرور راه‌اندازی شده است (این مرحله کلیدی است).
+
+برای راه‌اندازی مجدد سرور، از دستور زیر استفاده کنید:
+
+$ vncserver-start
+
+متنی مانند localhost:1 مشاهده خواهید کرد. این آدرس را کپی کرده و به فروشگاه Google Play بروید و اپلیکیشن زیر را جستجو کنید:
+
+RealVNC Viewer - Remote Desktop
+
+اپلیکیشن را نصب کرده، باز کنید و برای افزودن اتصال جدید روی دکمه + ضربه بزنید.
+
+در کادر اول، آدرس کپی شده را وارد کنید (مثال: localhost:1).
+
+در کادر دوم، نام دستگاه را وارد کنید، مثلاً "BackBox".
+
+روی OK ضربه بزنید.
+
+هنگامی که درخواست شد، رمز عبوری که قبلاً ذخیره کرده‌اید را وارد کنید.
+
+نکات مهم
+
+1. اطمینان حاصل کنید که اتصال اینترنت شما پایدار و سریع است.
+
+2. هر بار که می‌خواهید رابط گرافیکی را اجرا کنید، دستور زیر را وارد کنید:
+
+$ vncserver-start
+
+3. برای توقف سرور، از دستور زیر استفاده کنید:
+
+$ vncserver-stop
+
+4. برای حذف نصب، از دستور زیر استفاده کنید:
+
+$ wget https://raw.githubusercontent.com/EXALAB/AnLinux-Resources/master/Scripts/Uninstaller/BackBox/UNI-backbox.sh && bash UNI-backbox.sh 
+

@@ -1,0 +1,60 @@
+Tool-X is an educational tool manager for Termux and Linux systems. It was originally developed for Termux and other Android terminals. With Tool-X, you can easily explore and install a large collection of open-source security and network tools in Termux (Android) and other Linux-based distributions. Now Tool-X is also available for Ubuntu, Debian, and more.
+
+Operating System Requirements
+
+Tool-X works on the following operating systems:
+
+Android (using the Termux app)
+
+Linux (Debian-based systems)
+
+How to Install
+
+Open the terminal and type the following commands:
+
+$ apt update 
+
+$ apt install git 
+
+$ git clone https://github.com/fu8uk1/Tool-X.git 
+
+$ cd Tool-X 
+
+$ chmod +x install.aex 
+
+$ sh install.aex 
+
+If it does not work, try this command: 
+
+$ ./install.aex
+
+How to Use
+
+After installation, you can open Tool-X by typing:
+
+$ toolx
+
+From the menu, you can:
+
+(0) : Install all available tools.
+
+(1) : Show all tools and choose the one you want to install.
+
+(2) : Browse tools by category.
+
+(3) : Install supported Linux environments inside Termux.
+
+(4) : Update Tool-X.
+
+(5) : View information about the project.
+
+(x) : Exit Tool-X.
+
+Notes & Disclaimer
+
+Tool-X is designed for educational and research purposes only.
+
+Always use the tools responsibly to learn about cybersecurity, networking, and Linux systems.
+
+The developers are not responsible for any misuse. 
+

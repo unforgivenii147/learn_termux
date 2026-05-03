@@ -1,0 +1,150 @@
+$ pwd
+
+To know the current open track
+
+$ help
+
+Help that contains all the codes
+
+$ ls
+
+Show the files that exist in the tool or the main page
+
+$ cd
+
+To navigate between files and access the tools
+
+Example: cd file
+
+The file to be accessed (file)
+
+$ cd ..
+
+To go back
+
+$ cd + double click on the space bar
+
+To return to the homepage
+
+$ exit
+
+To exit the tools, pages, or the program
+
+$ rm -rf
+
+To delete files
+
+Example: rm -rf file
+
+The file to be deleted (file)
+
+$ mv
+
+To move files
+
+Example: mv file kali
+‏
+The file to be moved (file)
+
+The destination folder for the file to be moved (kali)
+
+$ cp -r
+
+To copy files
+
+Example: cp -r file kali
+
+The file to be copied (file)
+
+The destination folder for the file to be copied ‏(kali)
+
+$ ifconfig
+
+To know the device's IP
+
+$ iwconfig
+
+To know the connection details and the wireless devices
+
+$ unzip
+
+To decompress files
+
+Example: unzip ‪file.zip‬
+
+The file to be decompressed (‪file.zip‬)
+
+$ mkdir
+
+To create a file
+
+Example: mkdir file
+
+The file to be created (file)
+
+$ clear
+
+To clear the program's screen when it is full of codes
+
+&&
+
+To execute two or more commands together with one click instead of executing the commands one by one, you can use this code to assign multiple commands to run with a single command
+
+Example:
+
+$ pkg install python && pkg install python 2 
+
+Now the python and python2 libraries will be downloaded together. You can write more than ten codes using the above method
+
+-y
+
+This code is used for instant confirmation when installing the tools. Sometimes, the program tells you how much storage this tool will need and asks you to confirm by typing y or reject by typing n; typing y leads to instant confirmation
+
+Example:
+
+$ pkg install python -y
+
+Important notes:
+
+1- If the tool's name ends with .py, the tool needs python, python2, or python3 to run or to get installed
+
+Example:
+
+$ python ‪example.py‬
+
+If python does not work, try python2 and python3
+
+How to install python is in the next lesson
+
+2- If the tool's name ends with .sh, it means that the tool needs the Bash language to run or to get installed
+
+Example:
+
+$ bash ‪example.sh‬
+
+In case this method does not work, you can use this code ./
+
+Example:
+
+$ ./‪example.sh‬
+
+3- If the tool's name ends with .aex, you will need the code sh or ./ to run the tool or install it
+
+Example:
+
+$ sh example.aex
+
+Or
+
+$ ./install.aex
+
+4- If the tool's name ends with .php, it means that the tool needs php library to run or to get installed
+
+Example:
+
+$ php example.php
+
+In the next lesson, the installation of php will be illustrated
+
+5- The $ sign at the beginning of the line is not part of the command; it indicates that you are in a new line/row. Therefore, do not type it when you execute commands
+

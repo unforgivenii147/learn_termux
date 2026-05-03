@@ -1,0 +1,28 @@
+Pdfencrypt یک ابزار ساده و مؤثر برای رمزگذاری و محافظت از فایل‌های PDF است. این ابزار به شما کمک می‌کند تا فایل‌های PDF را با رمز عبور قفل کنید تا از دسترسی یا تغییر غیرمجاز جلوگیری شود.
+
+نصب
+
+$ apt update 
+
+$ apt upgrade 
+
+$ apt install git 
+
+$ apt install python 
+
+$ git clone https://github.com/Anontemitayo/Pdfencrypt 
+
+$ cd Pdfencrypt 
+
+$ ls 
+
+$ python install.py
+
+برای اجرای ابزار در Termux:
+
+$ python Pdfencrypt.py
+
+برای اجرای ابزار در لینوکس:
+
+$ python3 Pdfencrypt.py 
+

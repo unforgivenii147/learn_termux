@@ -1,0 +1,20 @@
+دستورات زیر را اجرا کنید:
+
+$ apt update
+
+$ apt upgrade
+
+$ apt install zip
+
+$ apt install unzip
+
+برای ایجاد فایل:
+
+$ zip example.zip
+
+فایلی که ایجاد می‌شود با نام "example" خواهد بود — این نام را با نام دلخواه خود جایگزین کنید.
+
+برای استخراج فایل:
+
+$ unzip example.zip 
+

@@ -1,0 +1,28 @@
+ویژگی‌ها:
+
+1. اجرای تمام ابزارهای Kali Linux.
+
+2. اجرای ابزارها بدون نیاز به دسترسی root، زیرا Kali Linux برای اجرای ابزارها نیازی به root ندارد.
+
+3. شبیه‌سازی سریع Kali Linux روی تلفن همراه.
+
+4. تبدیل دستورات Termux به دستورات Kali Linux، مانند جایگزینی pkg با apt.
+
+مراحل نصب:
+
+$ pkg install wget openssl-tool proot -y && hash -r && wget https://raw.githubusercontent.com/EXALAB/AnLinux-Resources/master/Scripts/Installer/Kali/kali.sh && bash kali.sh
+
+برای اجرای ترمینال:
+
+$ ./start-kali.sh
+
+پس از اجرای ترمینال، سیستم را با دستورات زیر به‌روزرسانی کنید:
+
+$ apt update
+
+$ apt upgrade
+
+توجه:
+
+توصیه می‌شود سیستم و ابزارها را به صورت منظم به‌روزرسانی کنید تا آخرین بهبودها و اصلاحات را دریافت کنید.
+

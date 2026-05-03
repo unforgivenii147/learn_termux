@@ -1,0 +1,42 @@
+این ابزار به شما امکان می‌دهد چندین عملیات مفید در زمینه شبکه و امنیت را انجام دهید، مانند:
+
+استعلام اطلاعات سیستم
+
+جستجوی DNS
+
+جستجوی Whois
+
+Traceroute
+
+جستجوی GeoIP
+
+اسکن پورت‌ها
+
+جستجوی معکوس IP
+
+جستجوی معکوس DNS
+
+این ابزار برای استفاده در Termux و Kali Linux مناسب است.
+
+نصب و اجرای ابزار
+
+دستورات زیر را به‌طور کامل کپی کرده و در ترمینال (Termux یا Kali Linux) جای‌گذاری کنید:
+
+$ apt update
+
+$ apt upgrade -y
+
+$ apt install git -y
+
+$ apt install python -y
+
+$ git clone https://github.com/vpphacker/VPP-Lib.git
+
+$ cd VPP-Library
+
+$ python install.py
+
+$ python3 vpplib.py
+
+پس از اجرای آخرین دستور، ابزار شما را گام به گام برای استفاده از قابلیت‌هایش راهنمایی می‌کند.
+
